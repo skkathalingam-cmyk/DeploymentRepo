@@ -31,7 +31,7 @@
 		<javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version>
 
 		<!-- platform classifier default (overridden by profiles or -Djavafx.platform=...) -->
-		<javafx.platform>${javafx.platform}</javafx.platform>
+		<javafx.platform>win</javafx.platform>
 	</properties>
 
 	<dependencies>
@@ -138,17 +138,11 @@
 							<artifactId>lombok</artifactId>
 						</exclude>
 					</excludes>
+					<mainClass>com.application.DeploymentApplication.DbLauncher</mainClass>
 				</configuration>
 			</plugin>
 
 			<!-- JavaFX maven plugin (optional helper to run JavaFX: mvn javafx:run) -->
-			<plugin>
-				<groupId>org.springframework.boot</groupId>
-				<artifactId>spring-boot-maven-plugin</artifactId>
-				<configuration>
-					<mainClass>com.application.DeploymentApplication.DbLauncher</mainClass>
-				</configuration>
-			</plugin>
 
 		</plugins>
 	</build>

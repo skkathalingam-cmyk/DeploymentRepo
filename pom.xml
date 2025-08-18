@@ -15,7 +15,7 @@
 
 	<groupId>com.application</groupId>
 	<artifactId>DeploymentApplication</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>1.0.0</version>
 	<name>DeploymentApplication</name>
 	<description>Demo project for practicing Application Deployment</description>
 
